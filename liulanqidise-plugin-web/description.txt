@@ -1,1 +1,0 @@
-This is a simple webpage background color switching plugin; It's very simple and has no complex structure. I uploaded it here to commemorate my first plugin.

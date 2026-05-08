@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "随心换背景",
+  "version": "2.0",
+  "description": "点击图标选择颜色，改变网页背景",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "选颜色"
+  },
+  "permissions": ["activeTab", "scripting"]
+}
